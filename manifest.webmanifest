@@ -1,0 +1,17 @@
+{
+  "name": "FBALedger — Amazon FBA Fee & Profit Calculator",
+  "short_name": "FBALedger",
+  "description": "Amazon US FBA fee & profit calculator: 2027 referral fees, fulfillment fees, storage, FBA vs FBM and break-even ACoS.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFBF5",
+  "theme_color": "#FFFBF5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

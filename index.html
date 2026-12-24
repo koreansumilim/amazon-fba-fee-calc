@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFBF5">
+  <title>Amazon FBA Fee &amp; Profit Calculator (2027 Fees) | FBALedger</title>
+  <meta name="description" content="Free Amazon FBA fee &amp; profit calculator for US sellers using the 2027 rate card (from January 15, 2027): category referral fees, small &amp; large standard FBA fulfillment fees by weight and price band, the 3.5% fuel &amp; logistics surcharge, age-based monthly storage fees, FBA vs FBM profit, margin and ROI, and break-even ACoS (BEP ACoS).">
+  <meta name="keywords" content="amazon fba fee calculator, amazon fba profit calculator, amazon referral fee calculator, fba fulfillment fee 2027, amazon fba fees 2027, fba storage fee calculator, fba vs fbm calculator, break even acos calculator, bep acos, amazon seller fees, fba margin calculator, FBALedger">
+  <meta name="author" content="FBALedger">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/amazon-fba-fee-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FBALedger — Amazon FBA Fee &amp; Profit Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Amazon FBA Fee &amp; Profit Calculator (2027) | FBALedger">
+  <meta property="og:description" content="Enter price, weight and cost to see referral fee, FBA fulfillment fee (2027 rate card), storage, FBA vs FBM profit, margin, ROI and break-even ACoS per unit.">
+  <meta property="og:url" content="https://koreansumilim.github.io/amazon-fba-fee-calc/">
+  <meta property="og:image" content="https://koreansumilim.github.io/amazon-fba-fee-calc/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FBALedger — Amazon FBA Fee and Profit Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Amazon FBA Fee &amp; Profit Calculator (2027) — FBALedger">
+  <meta name="twitter:description" content="2027 US FBA referral, fulfillment and storage fees, FBA vs FBM profit, and break-even ACoS — worked out per unit in one screen.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/amazon-fba-fee-calc/previews/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "FBALedger — Amazon FBA Fee & Profit Calculator",
+    "url": "https://koreansumilim.github.io/amazon-fba-fee-calc/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Amazon US FBA fee and profit calculator using the 2027 rate card: referral fees by category, small and large standard fulfillment fees by weight and price band, 3.5% fuel and logistics surcharge, age-based monthly storage fees, FBA vs FBM profit and ROI, and break-even ACoS.",
+    "featureList": [
+      "Category referral fee with tiered exceptions",
+      "2027 FBA fulfillment fee (weight band x price band) + 3.5% surcharge",
+      "Age-based monthly storage fee (2027 unified rate)",
+      "FBA vs FBM profit, margin and ROI",
+      "Break-even ACoS and break-even ROAS"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Amazon FBA charge per unit in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FBALedger uses the 2027 US FBA standard-size rate card, effective January 15, 2027. The fee depends on three things: size tier (small or large standard), shipping weight band, and price band (under $10, $10–$50, over $50). For example, a large standard item weighing 8+ to 12 oz priced $10–$50 has a $4.26 rate card fee; add the 3.5% fuel and logistics surcharge and it is about $4.41. Amazon says the average FBA fulfillment fee rises $0.19 per unit in 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the referral fee for most Amazon categories?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most categories — Home & Kitchen, Toys & Games, Sports & Outdoors, Tools & Home Improvement, Office Products and Pets — charge 15% of the total sale price with a $0.30 minimum per unit. Exceptions are tiered: Electronics Accessories 15% up to $100 then 8% above; Furniture 15% up to $200 then 10%; Consumer Electronics, Computers and Full-size Appliances 8%; Automotive and Business, Industrial & Scientific 12%; Tires 10%; Clothing 5% up to $15, 10% $15–$20, 17% above $20; Jewelry 20% up to $250 then 5%; Watches 16% up to $1,500 then 3%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the 3.5% fuel and logistics surcharge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Since April 17, 2026 Amazon adds a 3.5% fuel and logistics-related surcharge to US FBA fulfillment fees. It is calculated on the fulfillment fee rather than the sale price, and it applies on top of both non-peak and holiday peak rates. Amazon has said the surcharge remains unchanged in 2027. FBALedger shows the rate card fee and the surcharge separately so you can see both numbers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are FBA monthly storage fees calculated in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unit volume in cubic feet (length × width × height in inches ÷ 1,728) is multiplied by the monthly rate and the months the unit sits in the warehouse. From February 1, 2027 Amazon's Unified Monthly Storage Fee replaces the base storage fee and aged inventory surcharge with one age-based rate per cubic foot: standard-size inventory pays $0.78 for 0–180 days, $2.78 for 181–270 days, $6.68 for 271–365 days, $7.68 for 366–455 days and $8.68 from 456 days. October to December adds $1.62 per cubic foot for standard-size stock."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between FBA and FBM in this calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both pay the same referral fee and your product cost. FBA also pays the FBA fulfillment fee, the 3.5% surcharge and monthly storage; FBM pays your own shipping and packaging cost per unit instead (entered as the FBM cost field). FBALedger shows profit, margin and ROI side by side, before and after the same PPC ad spend, so you can see which fulfillment method keeps more of each sale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is break-even ACoS and how is it calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Break-even ACoS (BEP ACoS) is the highest advertising cost as a share of sale price at which a unit still makes zero profit. FBALedger divides profit before ads by the sale price: for a $29.99 item earning $12.36 before ads, BEP ACoS is about 41.2%. Break-even ROAS is 1 ÷ BEP ACoS (about 2.43×). If your actual ACoS is lower than BEP ACoS, the sale is profitable; above it, ads lose money on each unit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my under-$10 item lose the Low-Price FBA rate in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "From January 15, 2027 Amazon narrows Low-Price FBA rates. Sellers in Automotive & Powersports, Compact Appliances, Computers, Musical Instruments & AV Production, and Media no longer get the under-$10 fulfillment rate — those products pay the $10–$50 rate even when priced at $9.99. FBALedger applies that rule automatically when the 2027 rate card is selected. Exactly $10 or $50 is billed in the $10–$50 band."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What counts as shipping weight, and how is the weight band chosen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amazon bills the greater of the unit's actual weight and its dimensional weight for the size tier. FBALedger uses the shipping weight you enter in ounces, then picks the weight band: small standard up to 16 oz in 2 oz bands; large standard up to 20 lb in 4 oz steps to 3 lb, then $0.08 per additional 4 oz. Small standard also has dimension limits (max 15 × 12 × 0.75 in) and large standard 18 × 14 × 8 in — confirm the tier in Seller Central if your unit is near a limit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are peak holiday fees included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 2026 holiday peak rate card (October 15, 2026 to January 14, 2027) is available in the rate card selector. Peak fees are charged when a unit ships, not when it is ordered, and the 3.5% surcharge applies on top of peak rates too. Amazon has not yet published the late-2027 peak card, so 2027 non-peak rates apply from January 15, 2027 through at least October 14, 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is FBALedger compared with Seller Central?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FBALedger reproduces Amazon's published 2027 standard-size rate card, category referral fees and age-based storage rates as of December 25, 2026. It does not model clothing, dangerous goods, oversize/bulky tiers, low-inventory-level fees, inbound placement fees, returns, prep services or country-specific taxes. Treat the results as an estimate and confirm final fees with the Revenue Calculator in Seller Central and your settlement reports."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./" aria-label="FBALedger home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#33475B"/>
+            <rect x="12" y="16" width="40" height="32" rx="3" fill="#FFF6DC"/>
+            <path d="M12 26h40M12 36h40" stroke="#D98E72" stroke-width="2"/>
+            <path d="M26 12v40" stroke="#D98E72" stroke-width="2"/>
+            <circle cx="46" cy="46" r="7" fill="#A9C0D8"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>FBALedger</strong><small>Amazon FBA fee &amp; profit desk</small></span>
+      </a>
+      <span class="masthead-date">2027 Rate Card · Verified Dec 25, 2026</span>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="heroTitle">
+      <p class="hero-kicker">Amazon US FBA · Referral · Fulfillment · Storage · Ads</p>
+      <h1 id="heroTitle">Know your margin <em>before</em> you list.</h1>
+      <p class="hero-sub">Type in price, shipping weight and product cost. FBALedger applies the 2027 US FBA rate card (effective January 15, 2027), the 3.5% fuel &amp; logistics surcharge and age-based storage fees — then shows your net profit, FBA vs FBM, and the break-even ACoS where ads stop paying for themselves.</p>
+      <div class="hero-strip">
+        <span class="strip-item"><b>15%</b> most-category referral fee</span>
+        <span class="strip-item"><b>+3.5%</b> fuel &amp; logistics surcharge</span>
+        <span class="strip-item"><b>$0.19</b> avg. 2027 fulfillment change / unit</span>
+        <span class="strip-item"><b>0.78</b> $/cu ft · 0–180 day storage (off-peak)</span>
+      </div>
+    </section>
+
+    <section class="ledger-grid" aria-label="Calculator">
+      <!-- LEFT: inputs -->
+      <div class="input-column">
+        <form id="calcForm" novalidate>
+          <fieldset class="ledger-card">
+            <legend class="card-legend"><span class="card-no">01</span> The product</legend>
+            <div class="field">
+              <label for="salePrice">Sale price <span class="unit">USD</span></label>
+              <input type="number" id="salePrice" inputmode="decimal" min="0.5" max="100000" step="0.01" value="29.99" autocomplete="off">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="productCost">Product cost per unit <span class="unit">USD</span></label>
+                <input type="number" id="productCost" inputmode="decimal" min="0" max="100000" step="0.01" value="8.00" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="inboundCost">Inbound freight + prep <span class="unit">USD</span></label>
+                <input type="number" id="inboundCost" inputmode="decimal" min="0" max="1000" step="0.01" value="0.75" autocomplete="off">
+              </div>
+            </div>
+            <div class="field">
+              <label for="category">Fee category (referral fee)</label>
+              <select id="category">
+                <option value="home-kitchen" selected>Home &amp; Kitchen — 15%</option>
+                <option value="toys">Toys &amp; Games — 15%</option>
+                <option value="sports">Sports &amp; Outdoors — 15%</option>
+                <option value="tools">Tools &amp; Home Improvement — 15%</option>
+                <option value="office">Office Products — 15%</option>
+                <option value="pet-supplies">Pet Supplies — 15%</option>
+                <option value="beauty">Beauty, Health &amp; Personal Care — 8% ≤ $10, 15% above</option>
+                <option value="baby">Baby Products — 8% ≤ $10, 15% above</option>
+                <option value="grocery">Grocery &amp; Gourmet — 8% ≤ $15, 15% above</option>
+                <option value="clothing">Clothing &amp; Accessories — 5% ≤ $15, 10% $15–$20, 17% above $20</option>
+                <option value="consumer-electronics">Consumer Electronics — 8%</option>
+                <option value="electronics-accessories">Electronics Accessories — 15% up to $100, 8% above</option>
+                <option value="computers">Computers — 8%</option>
+                <option value="furniture">Furniture — 15% up to $200, 10% above</option>
+                <option value="compact-appliances">Appliances – Compact — 15% up to $300, 8% above</option>
+                <option value="fullsize-appliances">Appliances – Full-size — 8%</option>
+                <option value="automotive">Automotive &amp; Powersports — 12%</option>
+                <option value="business-industrial">Business, Industrial &amp; Scientific — 12%</option>
+                <option value="musical-instruments">Musical Instruments &amp; AV Production — 15%</option>
+                <option value="jewelry">Jewelry — 20% up to $250, 5% above</option>
+                <option value="watches">Watches — 16% up to $1,500, 3% above</option>
+                <option value="tires">Tires — 10%</option>
+                <option value="media">Media (Books, DVD, Music, Software, Video) — 15%</option>
+                <option value="everything-else">Everything Else — 15%</option>
+                <option value="custom">Custom percentage…</option>
+              </select>
+            </div>
+            <div class="field" id="customRateField" hidden>
+              <label for="customRate">Custom referral fee <span class="unit">%</span></label>
+              <input type="number" id="customRate" inputmode="decimal" min="0" max="45" step="0.1" value="15" autocomplete="off">
+            </div>
+          </fieldset>
+
+          <fieldset class="ledger-card">
+            <legend class="card-legend"><span class="card-no">02</span> Size, weight &amp; rate period</legend>
+            <div class="field-row">
+              <div class="field">
+                <label for="sizeTier">Size tier</label>
+                <select id="sizeTier">
+                  <option value="small">Small standard (≤ 16 oz)</option>
+                  <option value="large" selected>Large standard (≤ 20 lb)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="weightOz">Shipping weight <span class="unit">oz</span></label>
+                <input type="number" id="weightOz" inputmode="decimal" min="0.1" max="999" step="0.1" value="12" autocomplete="off">
+              </div>
+            </div>
+            <div class="field">
+              <label for="ratePeriod">Fulfillment rate card</label>
+              <select id="ratePeriod">
+                <option value="y2027" selected>2027 rate card — Jan 15, 2027 onward (non-peak)</option>
+                <option value="peak2026">2026 holiday peak — Oct 15, 2026 to Jan 14, 2027</option>
+              </select>
+            </div>
+            <p class="hint" id="bandHint">Price band and weight band are picked automatically from the price and weight you enter.</p>
+          </fieldset>
+
+          <fieldset class="ledger-card">
+            <legend class="card-legend"><span class="card-no">03</span> Storage &amp; FBM option</legend>
+            <div class="field-row field-row-3">
+              <div class="field">
+                <label for="dimL">Length <span class="unit">in</span></label>
+                <input type="number" id="dimL" inputmode="decimal" min="0.1" max="120" step="0.1" value="10" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="dimW">Width <span class="unit">in</span></label>
+                <input type="number" id="dimW" inputmode="decimal" min="0.1" max="120" step="0.1" value="8" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="dimH">Height <span class="unit">in</span></label>
+                <input type="number" id="dimH" inputmode="decimal" min="0.1" max="120" step="0.1" value="2" autocomplete="off">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="storageMonths">Avg. months in storage</label>
+                <input type="number" id="storageMonths" inputmode="decimal" min="0" max="12" step="0.5" value="1" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="storageSeason">Storage season</label>
+                <select id="storageSeason">
+                  <option value="offpeak" selected>Jan–Sep (off-peak)</option>
+                  <option value="peak">Oct–Dec (peak add-on)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="storageAge">Inventory age band (2027 unified storage fee)</label>
+              <select id="storageAge">
+                <option value="0" selected>0–180 days — $0.78 / cu ft</option>
+                <option value="1">181–270 days — $2.78 / cu ft</option>
+                <option value="2">271–365 days — $6.68 / cu ft</option>
+                <option value="3">366–455 days — $7.68 / cu ft</option>
+                <option value="4">456+ days — $8.68 / cu ft</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fbmCost">FBM shipping + packaging per unit <span class="unit">USD</span></label>
+              <input type="number" id="fbmCost" inputmode="decimal" min="0" max="500" step="0.01" value="6.50" autocomplete="off">
+            </div>
+            <p class="hint">Unit volume: <strong id="cubicFeet">0.093</strong> cu ft. Storage uses the 2027 Unified Monthly Storage Fee (effective Feb 1, 2027). The 3.5% fuel &amp; logistics surcharge is added to the fulfillment fee shown on Amazon's rate card.</p>
+          </fieldset>
+
+          <fieldset class="ledger-card">
+            <legend class="card-legend"><span class="card-no">04</span> Advertising</legend>
+            <div class="field">
+              <label for="acos">PPC ad spend — ACoS <span class="unit">% of sale price</span></label>
+              <input type="number" id="acos" inputmode="decimal" min="0" max="200" step="0.5" value="10" autocomplete="off">
+              <input class="range" type="range" id="acosRange" min="0" max="60" step="1" value="10" aria-label="ACoS slider">
+            </div>
+            <p class="hint">ACoS = ad spend ÷ ad-attributed sales. The break-even ACoS below is the ceiling before a unit stops making money.</p>
+          </fieldset>
+        </form>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary" id="copyBtn">Copy results</button>
+          <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <!-- RIGHT: results -->
+      <div class="result-column" aria-live="polite">
+        <div class="result-card" id="resultCard">
+          <div class="result-head">
+            <span class="result-kicker">Net profit per unit · after ads</span>
+            <p class="result-big" id="netProfit">$0.00</p>
+            <p class="result-sub"><span id="fbaProfitLabel">FBA net margin 0%</span> · <span id="fbaRoiLabel">ROI 0%</span></p>
+          </div>
+
+          <p class="calc-warning" id="calcWarning" role="alert" hidden></p>
+
+          <dl class="fee-list">
+            <div class="frow"><dt>Referral fee <span class="mini" id="referralRateLabel">15%</span></dt><dd id="referralFee">$0.00</dd></div>
+            <div class="frow"><dt>Fulfillment fee (incl. 3.5% surcharge)</dt><dd id="fulfillmentFee">$0.00</dd></div>
+            <div class="frow frow-sub"><dt>· rate card <span id="weightBandLabel">Large standard · 8+ to 12 oz</span></dt><dd id="fulfillmentBase">$0.00</dd></div>
+            <div class="frow frow-sub"><dt>· 3.5% fuel &amp; logistics surcharge</dt><dd id="surchargeFee">$0.00</dd></div>
+            <div class="frow"><dt>Monthly storage fee <span class="mini" id="storageRateLabel">$0.78/cu ft · 1 mo</span></dt><dd id="storageFee">$0.00</dd></div>
+            <div class="frow"><dt>Product cost + inbound</dt><dd id="cogsTotal">$0.00</dd></div>
+            <div class="frow"><dt>PPC ad spend <span class="mini" id="acosLabel">10%</span></dt><dd id="adSpend">$0.00</dd></div>
+            <div class="frow frow-total"><dt>Net profit per unit</dt><dd id="netProfitRow">$0.00</dd></div>
+          </dl>
+
+          <div class="breakdown-card" id="breakdownCard">
+            <div class="breakdown-head">
+              <h3>Where the sale price goes</h3>
+              <span class="mini" id="priceBandLabel">$10–$50 band</span>
+            </div>
+            <div class="breakdown-bars" id="breakdownBars" role="list"></div>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat"><span>Break-even ACoS</span><b id="beAcos">0%</b><small id="beAcosNote">max ad spend $0.00 / unit</small></div>
+            <div class="stat"><span>Break-even ROAS</span><b id="beRoas">0.0×</b><small>1 ÷ BEP ACoS</small></div>
+            <div class="stat"><span>Profit before ads</span><b id="fbaProfitPreAds">$0.00</b><small id="fbaMarginPreLabel">margin 0%</small></div>
+            <div class="stat"><span>ROI on landed cost</span><b id="fbaRoi">0%</b><small>profit ÷ (cost + inbound)</small></div>
+          </div>
+
+          <p class="acos-verdict" id="acosVerdict">—</p>
+        </div>
+
+        <div class="compare-card" id="compareCard">
+          <div class="breakdown-head">
+            <h3>FBA vs FBM — per unit</h3>
+            <span class="mini">same referral fee · ads applied to both</span>
+          </div>
+          <div class="compare-grid">
+            <div class="compare-col is-fba">
+              <span class="compare-tag">FBA</span>
+              <p class="compare-profit" id="fbaProfit">$0.00</p>
+              <p class="compare-line">Before ads <b id="fbaProfitPre">$0.00</b></p>
+              <p class="compare-line">Margin <b id="fbaMargin">0%</b></p>
+              <p class="compare-line">ROI <b id="fbaRoiCompare">0%</b></p>
+            </div>
+            <div class="compare-col is-fbm">
+              <span class="compare-tag">FBM</span>
+              <p class="compare-profit" id="fbmProfit">$0.00</p>
+              <p class="compare-line">Before ads <b id="fbmProfitPre">$0.00</b></p>
+              <p class="compare-line">Margin <b id="fbmMargin">0%</b></p>
+              <p class="compare-line">ROI <b id="fbmRoi">0%</b></p>
+            </div>
+          </div>
+          <p class="compare-verdict" id="fbaVsFbm">—</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fee reference table -->
+    <section class="table-card" aria-labelledby="tableTitle">
+      <div class="card-head">
+        <span class="card-no">05</span>
+        <h2 id="tableTitle">2027 US FBA fulfillment fee — standard-size quick reference</h2>
+        <span class="card-tag">before 3.5% surcharge</span>
+      </div>
+      <div class="table-scroll">
+        <table class="fee-table" id="feeTable">
+          <thead>
+            <tr>
+              <th scope="col">Size tier</th>
+              <th scope="col">Shipping weight</th>
+              <th scope="col">Under $10</th>
+              <th scope="col">$10 to $50</th>
+              <th scope="col">Over $50</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Small standard</td><td>2 oz or less</td><td>$2.64</td><td>$3.75</td><td>$4.31</td></tr>
+            <tr><td>Small standard</td><td>8+ to 10 oz</td><td>$2.87</td><td>$4.06</td><td>$4.62</td></tr>
+            <tr><td>Small standard</td><td>14+ to 16 oz</td><td>$2.99</td><td>$4.32</td><td>$4.88</td></tr>
+            <tr><td>Large standard</td><td>4 oz or less</td><td>$2.91</td><td>$3.79</td><td>$4.35</td></tr>
+            <tr><td>Large standard</td><td>8+ to 12 oz</td><td>$3.38</td><td>$4.26</td><td>$4.83</td></tr>
+            <tr><td>Large standard</td><td>1.75+ to 2 lb</td><td>$5.00</td><td>$5.98</td><td>$6.54</td></tr>
+            <tr><td>Large standard</td><td>3+ to 20 lb</td><td>$6.15 + $0.08/4 oz</td><td>$7.16 + $0.08/4 oz</td><td>$7.73 + $0.08/4 oz</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Rates effective January 15, 2027 (non-peak). Amazon publishes these rates without the 3.5% fuel &amp; logistics surcharge; FBALedger adds it. 2026 holiday peak rates (Oct 15, 2026 – Jan 14, 2027) are available in the rate card selector. Apparel, dangerous goods and oversize/bulky tiers use separate tables.</p>
+
+      <!-- EverBee editor tip inset (affiliate) -->
+      <aside class="everbee-tip" id="everbeeTip" aria-label="Editor's tip">
+        <div class="everbee-body">
+          <span class="everbee-kicker">Editor's tip · product research</span>
+          <h3>Before you price a unit, check what it actually sells for.</h3>
+          <p>FBALedger tells you what a unit earns once it sells — EverBee shows how fast similar listings move and what they charge, so your price band (and your referral fee) is based on real demand instead of a guess.</p>
+        </div>
+        <a class="everbee-link" id="everbeeLink" href="https://www.everbee.io/?via=sumi" target="_blank" rel="sponsored noopener">Check EverBee free <span aria-hidden="true">→</span></a>
+        <p class="affiliate-disclosure" id="affiliateDisclosure">Affiliate link — we may earn a commission at no extra cost to you.</p>
+      </aside>
+    </section>
+
+    <!-- How it works + sources -->
+    <section class="guide-card" aria-labelledby="guideTitle">
+      <div class="card-head">
+        <span class="card-no">06</span>
+        <h2 id="guideTitle">How the math works &amp; official sources</h2>
+      </div>
+      <div class="guide-grid">
+        <div>
+          <h3>What FBALedger computes</h3>
+          <ul>
+            <li><strong>Referral fee</strong> — category percentage of the total sale price, with the tiered exceptions Amazon prints (e.g. Electronics Accessories 15% up to $100 then 8%; Furniture 15% up to $200 then 10%; Clothing 5% / 10% / 17% by price band). Minimum $0.30 per unit on most categories.</li>
+            <li><strong>FBA fulfillment fee</strong> — 2027 standard-size rate card (from Jan 15, 2027): size tier × shipping weight band × price band (under $10 / $10–$50 / over $50), plus the 3.5% fuel &amp; logistics surcharge (applied to the fulfillment fee, not the sale price).</li>
+            <li><strong>Monthly storage fee</strong> — unit volume (L × W × H ÷ 1,728 cu ft) × the 2027 Unified Monthly Storage Fee by inventory age (0–180 days $0.78 / 181–270 $2.78 / 271–365 $6.68 / 366–455 $7.68 / 456+ $8.68 per cu ft, off-peak) × average months held. Oct–Dec adds +$1.62 per cu ft for standard-size.</li>
+            <li><strong>Net profit</strong> = sale price − referral fee − fulfillment fee − storage − product cost − inbound − PPC ad spend.</li>
+            <li><strong>Margin</strong> = net profit ÷ sale price. <strong>ROI</strong> = net profit ÷ (product cost + inbound).</li>
+            <li><strong>Break-even ACoS</strong> = profit before ads ÷ sale price. <strong>Break-even ROAS</strong> = 1 ÷ BEP ACoS.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Rate changes on the 2027 card</h3>
+          <ul>
+            <li>Average FBA fulfillment fee up <strong>$0.19 per unit</strong> (~0.8% of average selling price); referral fees unchanged for most categories. Effective Jan 15, 2027.</li>
+            <li>Fuel &amp; logistics surcharge stays at <strong>3.5%</strong> (in place since April 17, 2026).</li>
+            <li>From <strong>Feb 1, 2027</strong>: storage utilization surcharge eliminated; aged inventory surcharge folded into a single age-based monthly storage fee.</li>
+            <li>From <strong>Jan 15, 2027</strong>: under-$10 (Low-Price FBA) rates no longer apply to Automotive &amp; Powersports, Compact Appliances, Computers, Musical Instruments &amp; AV Production, and Media.</li>
+            <li>Peak 2027 rates (Oct–Dec 2027) have not been published yet; use the 2026 holiday peak card for units shipping through Jan 14, 2027.</li>
+          </ul>
+          <h3>Official sources</h3>
+          <ul class="source-list">
+            <li><a href="https://sell.amazon.com/pricing" target="_blank" rel="noopener">Amazon — Selling on Amazon pricing (referral fee schedule)</a></li>
+            <li><a href="https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfillment-by-amazon-fees-for-2027" target="_blank" rel="noopener">Amazon Selling Partners — 2027 US referral &amp; FBA fee updates (Nov 5, 2026)</a></li>
+            <li><a href="https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW" target="_blank" rel="noopener">Seller Central — 2027 US FBA fulfillment fee changes</a></li>
+            <li><a href="https://sellercentral.amazon.com/help/hub/reference/external/GFU8NTVGHP2JQLCR" target="_blank" rel="noopener">Seller Central — Low-inventory-level fee (Feb 1, 2027 update)</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer"><strong>Estimate only — not financial, tax or legal advice.</strong> Fees vary by category, dimensions, apparel/dangerous-goods status, peak dates and program enrollment. Amazon rounds and assesses fees differently by program, and the 2027 card changes take effect January 15, 2027 (storage and low-inventory rules February 1, 2027). Always confirm final fees with the Revenue Calculator in Seller Central and your own settlement reports.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" aria-labelledby="faqTitle">
+      <div class="card-head">
+        <span class="card-no">07</span>
+        <h2 id="faqTitle">Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>How much does Amazon FBA charge per unit in 2027?</summary>
+          <p>FBALedger uses the 2027 US FBA standard-size rate card, effective January 15, 2027. The fee depends on three things: size tier (small or large standard), shipping weight band, and price band (under $10, $10–$50, over $50). For example, a large standard item weighing 8+ to 12 oz priced $10–$50 has a $4.26 rate card fee; add the 3.5% fuel and logistics surcharge and it is about $4.41. Amazon says the average FBA fulfillment fee rises $0.19 per unit in 2027.</p>
+        </details>
+        <details>
+          <summary>What is the referral fee for most Amazon categories?</summary>
+          <p>Most categories — Home &amp; Kitchen, Toys &amp; Games, Sports &amp; Outdoors, Tools &amp; Home Improvement, Office Products and Pets — charge 15% of the total sale price with a $0.30 minimum per unit. Exceptions are tiered: Electronics Accessories 15% up to $100 then 8% above; Furniture 15% up to $200 then 10%; Consumer Electronics, Computers and Full-size Appliances 8%; Automotive and Business, Industrial &amp; Scientific 12%; Tires 10%; Clothing 5% up to $15, 10% $15–$20, 17% above $20; Jewelry 20% up to $250 then 5%; Watches 16% up to $1,500 then 3%.</p>
+        </details>
+        <details>
+          <summary>What is the 3.5% fuel and logistics surcharge?</summary>
+          <p>Since April 17, 2026 Amazon adds a 3.5% fuel and logistics-related surcharge to US FBA fulfillment fees. It is calculated on the fulfillment fee rather than the sale price, and it applies on top of both non-peak and holiday peak rates. Amazon has said the surcharge remains unchanged in 2027. FBALedger shows the rate card fee and the surcharge separately so you can see both numbers.</p>
+        </details>
+        <details>
+          <summary>How are FBA monthly storage fees calculated in 2027?</summary>
+          <p>Unit volume in cubic feet (length × width × height in inches ÷ 1,728) is multiplied by the monthly rate and the months the unit sits in the warehouse. From February 1, 2027 Amazon's Unified Monthly Storage Fee replaces the base storage fee and aged inventory surcharge with one age-based rate per cubic foot: standard-size inventory pays $0.78 for 0–180 days, $2.78 for 181–270 days, $6.68 for 271–365 days, $7.68 for 366–455 days and $8.68 from 456 days. October to December adds $1.62 per cubic foot for standard-size stock.</p>
+        </details>
+        <details>
+          <summary>What is the difference between FBA and FBM in this calculator?</summary>
+          <p>Both pay the same referral fee and your product cost. FBA also pays the FBA fulfillment fee, the 3.5% surcharge and monthly storage; FBM pays your own shipping and packaging cost per unit instead (entered as the FBM cost field). FBALedger shows profit, margin and ROI side by side, before and after the same PPC ad spend, so you can see which fulfillment method keeps more of each sale.</p>
+        </details>
+        <details>
+          <summary>What is break-even ACoS and how is it calculated?</summary>
+          <p>Break-even ACoS (BEP ACoS) is the highest advertising cost as a share of sale price at which a unit still makes zero profit. FBALedger divides profit before ads by the sale price: for a $29.99 item earning $12.36 before ads, BEP ACoS is about 41.2%. Break-even ROAS is 1 ÷ BEP ACoS (about 2.43×). If your actual ACoS is lower than BEP ACoS, the sale is profitable; above it, ads lose money on each unit.</p>
+        </details>
+        <details>
+          <summary>Why did my under-$10 item lose the Low-Price FBA rate in 2027?</summary>
+          <p>From January 15, 2027 Amazon narrows Low-Price FBA rates. Sellers in Automotive &amp; Powersports, Compact Appliances, Computers, Musical Instruments &amp; AV Production, and Media no longer get the under-$10 fulfillment rate — those products pay the $10–$50 rate even when priced at $9.99. FBALedger applies that rule automatically when the 2027 rate card is selected. Exactly $10 or $50 is billed in the $10–$50 band.</p>
+        </details>
+        <details>
+          <summary>What counts as shipping weight, and how is the weight band chosen?</summary>
+          <p>Amazon bills the greater of the unit's actual weight and its dimensional weight for the size tier. FBALedger uses the shipping weight you enter in ounces, then picks the weight band: small standard up to 16 oz in 2 oz bands; large standard up to 20 lb in 4 oz steps to 3 lb, then $0.08 per additional 4 oz. Small standard also has dimension limits (max 15 × 12 × 0.75 in) and large standard 18 × 14 × 8 in — confirm the tier in Seller Central if your unit is near a limit.</p>
+        </details>
+        <details>
+          <summary>Are peak holiday fees included?</summary>
+          <p>The 2026 holiday peak rate card (October 15, 2026 to January 14, 2027) is available in the rate card selector. Peak fees are charged when a unit ships, not when it is ordered, and the 3.5% surcharge applies on top of peak rates too. Amazon has not yet published the late-2027 peak card, so 2027 non-peak rates apply from January 15, 2027 through at least October 14, 2027.</p>
+        </details>
+        <details>
+          <summary>How accurate is FBALedger compared with Seller Central?</summary>
+          <p>FBALedger reproduces Amazon's published 2027 standard-size rate card, category referral fees and age-based storage rates as of December 25, 2026. It does not model clothing, dangerous goods, oversize/bulky tiers, low-inventory-level fees, inbound placement fees, returns, prep services or country-specific taxes. Treat the results as an estimate and confirm final fees with the Revenue Calculator in Seller Central and your settlement reports.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Our own product card (ListingPull Pro) -->
+    <section class="own-tool-section" aria-labelledby="ownToolTitle">
+      <div class="own-tool-card" id="listingPullCard">
+        <div class="own-tool-body">
+          <span class="own-tool-badge">Our tool · for FBA &amp; Etsy sellers</span>
+          <h2 id="ownToolTitle">ListingPull Pro — pull listings, prices &amp; fees into a clean sheet</h2>
+          <p>If you research products by hand, ListingPull Pro is our Chrome extension that grabs listing data (titles, prices, fees, images, sales signals) straight into a spreadsheet — so you can feed real numbers into this calculator instead of guessing.</p>
+        </div>
+        <div class="own-tool-action">
+          <span class="own-tool-price">$9.99</span>
+          <a class="btn btn-primary" id="listingPullLink" href="https://standby76.gumroad.com/l/listingpull-pro" target="_blank" rel="noopener">See ListingPull Pro <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">FBALedger</p>
+      <p class="footer-note">Amazon FBA fee &amp; profit calculator — estimate only, not financial, tax or legal advice. Rates checked December 25, 2026.</p>
+      <p class="footer-small">Everything is calculated in your browser; nothing you type is sent to a server. · © 2026 FBALedger</p>
+      <div class="a2hs-slot" data-a2hs data-a2hs-lang="en"></div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="a2hs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
